@@ -1,0 +1,32 @@
+You are given n spare batteries to run a phone for exactly t minutes continuously.
+
+Each battery i works like this:
+- If it is fully charged, it can power the phone for capacity[i] minutes.
+- After it is fully used (depleted), it becomes empty and needs recharge[i] minutes
+  to become fully charged again.
+
+Initially, all batteries are fully charged.
+
+You must use batteries in cyclic order:
+0 -> 1 -> 2 -> ... -> n-1 -> 0 -> ...
+Whenever the current battery finishes, you try to take the next battery in this order.
+If the next battery is still recharging (not yet fully charged), you skip it and try the next one.
+If at any moment all batteries are recharging, then it is impossible to keep the phone running
+continuously, and you must return -1.
+
+Task:
+Simulate this process for t minutes of continuous phone usage and return:
+- the number of times you started using a fully-charged battery, or
+- -1 if continuous usage for t minutes is impossible.
+
+Input:
+- n (number of batteries)
+- t (required continuous usage time in minutes)
+- capacity[0..n-1]
+- recharge[0..n-1]
+
+Output:
+- integer = count of full-battery usages, or -1 if impossible.
+
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
